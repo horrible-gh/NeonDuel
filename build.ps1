@@ -23,6 +23,9 @@ if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
 }
 
+# Binary copies must carry the project license and third-party notices.
+Copy-Item -LiteralPath (Join-Path $root 'LICENSE'), (Join-Path $root 'THIRD_PARTY_NOTICES.txt') -Destination $dist -Force
+
 Write-Host ''
 Write-Host '[OK] Build complete' -ForegroundColor Green
 Write-Host $out
