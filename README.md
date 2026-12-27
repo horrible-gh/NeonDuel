@@ -39,3 +39,11 @@ GOOS=windows GOARCH=amd64 go build -o neon_duel.exe main.go
 ```
 
 No external Go module dependency is required.
+
+## License
+
+[MIT License](LICENSE) - Copyright (c) 2026 horrible-gh.
+
+The executable contains the Go runtime and standard library. Ship `LICENSE` and
+[`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt) with every copy of the executable; `build.ps1`
+copies both into `dist/`.
